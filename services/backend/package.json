@@ -13,7 +13,7 @@
     "./llm/registry": "./convex/llm/registry.ts"
   },
   "dependencies": {
-    "@anthropic-ai/sdk": "^1.12.0",
+    "@anthropic-ai/sdk": "^1.14.0",
     "@convex-dev/rate-limiter": "0.4.3",
     "@preisspiegel/core": "workspace:*",
     "convex": "^1.51.0",
@@ -21,7 +21,7 @@
   },
   "devDependencies": {
     "@edge-runtime/vm": "5.0.0",
-    "convex-test": "0.0.73",
-    "vite": "8.3.8"
+    "convex-test": "0.0.75",
+    "vite": "8.4.0"
   }
 }
